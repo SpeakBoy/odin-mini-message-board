@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <h1>Index</h1>
+        <table>
+            <caption>
+                <%= title %>
+            </caption>
+            <thead>
+                <tr>
+                    <th scope="col">User</th>
+                    <th scope="col">Message</th>
+                    <th scope="col">Date Added</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% messages.forEach((message) => { %>
+                    <tr>
+                        <th scope="row"><%= message.user %></th>
+                        <td><%= message.text %></td>
+                        <td><%= message.added.toLocaleString() %></td>
+                    </tr>
+                <% }); %>
+            </tbody>
+        </table>
+    </body>
+</html>
